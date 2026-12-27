@@ -1,0 +1,4 @@
+id,ownerId,registrationNumber,brand,model,batteryCapacityKwh,efficiencyKmPerKwh,preferredConnector,currentBatteryPercent
+"EV-001","U-0001","AP16EV1024","Tata","Nexon EV Max","40.5","7.6","CCS2_DC","38"
+"EV-002","U-0002","TS09EV4501","MG","ZS EV","50.3","7.4","TYPE2_AC","52"
+"EV-003","U-0004","AP17MN2266","MG","Nexon EV","300.0","6.5","CHADEMO","46"

@@ -1,0 +1,4 @@
+id,name,location,ratePaise,currency,active
+"ST-01","Central Charge Hub","City Centre","8000","INR","true"
+"ST-02","Green Point Campus","University Road","6500","INR","true"
+"ST-03","Highway Express Hub","NH-16 Service Road","11000","INR","true"

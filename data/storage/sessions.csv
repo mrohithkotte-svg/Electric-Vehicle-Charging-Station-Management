@@ -1,0 +1,2 @@
+id,bookingId,userId,vehicleId,stationId,startBattery,endBattery,kwhDelivered,durationMinutes,peakPowerKw,estimatedRangeKm,efficiencyKmPerKwh,recommendation,completedAt
+"SES-0001","BK-0002","U-0004","EV-003","ST-02","40","46","18.7","60","22","897.0","6.5","Consider a top-up charge before long highway travel.","2026-12-27T20:39:33.779396900"

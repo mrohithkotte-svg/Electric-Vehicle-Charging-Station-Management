@@ -1,0 +1,5 @@
+id,username,fullName,email,phone,passwordHash,role,createdAt
+"U-ADMIN","admin","System Admin","admin@evcharge.local","9876500001","240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9","ADMIN","2026-11-27T20:28:07.594987300"
+"U-0001","mini","Mini Sharma","mini@evcharge.local","9876501234","e915a43cdef7985ac6a9aa4cd61d5facb4591b254f441e8e7bcbf7e77e36b5dc","CUSTOMER","2026-12-17T20:28:07.624601200"
+"U-0002","arjun","Arjun Rao","arjun@evcharge.local","9876505678","572350dbd3dca1b229beee04f34710f1b9c0b71bb1da4ba8fda3161a85109a73","CUSTOMER","2026-12-22T20:28:07.628385500"
+"U-0004","user","username","user@gmail.com","8500022285","04f8996da763b7a969b1028ee3007569eaf3a635486ddab211d512c85b9df8fb","CUSTOMER","2026-12-27T20:30:25.859493800"

@@ -1,0 +1,10 @@
+spotId,stationId,slotNumber,connectorType,powerKw,statusCode,statusDetail
+"ST-01-S1","ST-01","1","TYPE2_AC","22","AVAILABLE",""
+"ST-01-S2","ST-01","2","TYPE2_AC","22","AVAILABLE",""
+"ST-01-S3","ST-01","3","CCS2_DC","60","RESERVED","BK-0001"
+"ST-01-S4","ST-01","4","CCS2_DC","120","AVAILABLE",""
+"ST-02-S1","ST-02","1","TYPE2_AC","22","AVAILABLE",""
+"ST-02-S2","ST-02","2","CCS2_DC","60","AVAILABLE",""
+"ST-02-S3","ST-02","3","CCS2_DC","60","AVAILABLE",""
+"ST-03-S1","ST-03","1","CCS2_DC","60","AVAILABLE",""
+"ST-03-S2","ST-03","2","CCS2_DC","120","AVAILABLE",""
